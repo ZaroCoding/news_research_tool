@@ -25,8 +25,8 @@ Built with LangChain, FAISS, Hugging Face sentence-transformers and Groq.
 ## Setup
 
 ```bash
-git clone <your-repo-url>
-cd news-research-tool
+git clone https://github.com/ZaroCoding/news_research_tool.git
+cd news_research_tool
 
 python -m venv venv
 # Windows
